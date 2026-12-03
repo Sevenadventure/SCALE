@@ -1,3 +1,5 @@
+**SCALE has moved.** Get the current version at https://seattlecomposers.org/tools . The pages below are the old v2.55 copies, kept so you can download a backup.
+
 # SCALE — Seattle Composers Alliance Logbook & Estimator
 
 A finance logbook for working artists that lives in **one file** and keeps your data **on your device**. Import bank statements (PDF/CSV/paste), categorize with rules, forecast cashflow, estimate taxes, track hours and mileage, and generate invoices.
